@@ -517,6 +517,8 @@ broaden,breikka
 broccoli,brokkoli
 broccoli,spergilkál
 broccoli,sprotakál
+broke,slitna
+broke down,slitna upp
 broken,bilun
 broken,bjagaður
 brokerage account,vörslureikningur
@@ -1019,6 +1021,7 @@ crush,mannþröng
 crypto-asset,sýndareigna
 cocoa liquor,kakómassi
 collar,hólkur
+come apart,slitna
 compel,neyða
 compel,knýja
 compel,þvinga
@@ -1080,6 +1083,7 @@ customer,kúnni
 customized,sérsníða
 cut,saxa
 cut,snið
+cut off,slitna
 cuticle,annögl
 cutting-edge,jaðar
 cyan,blágrænn
@@ -1291,6 +1295,7 @@ discriminate,mismuna
 discriminative tagger,aðgreiningarmarkari
 discipline,aga
 disclose,afhjúpa
+disconnect,slitna
 discussion,reifun
 discussion-worthy,umtalsvert
 disguise,dulargervi
@@ -1430,6 +1435,8 @@ effective interest,virkir vextir
 effective interst method - present value amortization
 effort,fyrirhöfn
 exclusively,einungis
+elastic band,teygja
+elasticity,teygja
 elbow,hnippa í
 elderberry,ylliber
 e-learning environments,fjarnámsumhverfi
@@ -1926,6 +1933,7 @@ gyrfalcon,fálki
 hagwon,frístund
 haircut,klipping
 hairpin,hárnál
+hairtie,teygja
 halibut,lúða
 hallucination,ofsjónir
 handle,handfang
@@ -3507,6 +3515,7 @@ riding,reið
 right to use another's land,ítak
 rigið,stirður
 rinse,skola
+rip,slitna
 ripple,gára
 risk,þora
 river,fljót
@@ -3540,6 +3549,7 @@ rough,harkalegt
 rough,stirður
 router,ráter
 rub somebody out,kála
+rubber band,teygja
 rude,ósvífinn
 ruffian,dólgur
 rule-based methods,regluaðferðir
@@ -4100,6 +4110,8 @@ strength,máttur
 strength,megn
 strength,þrek
 stress,árétta
+stretch,teygja
+stretches,teygjur
 strait,sund
 striated muscle,rákavöðvi
 striated muscle,þverrákóttur vöðvi
@@ -4259,6 +4271,7 @@ teach,skóla
 tea infuser,tesía
 teal,urtlitur
 eurasian teal,urtönd
+tear,slitna
 tea strainer,tesía
 technical product,tæknileg afurð
 teenage girl,táningsstúlkur
@@ -4555,6 +4568,7 @@ University of Iceland,Háskólinn,slang
 University Square,Háskólatorg,not slang
 university square,HT,slang
 unknown word guesser,giskari
+unmoored,slitna upp
 unpleasant,óviðfelldinn
 unremitting,þrotlaus
 unrivaled,óviðjafnanlegur
@@ -4679,6 +4693,7 @@ weak spot,veikleiki
 weak spot,bláþráður
 wealth wellbeing,efnahagur
 wealthy,auðfýkingur
+wear out,slitna
 weary,luinn
 web application,vefviðmót
 web portal,mínar síður
