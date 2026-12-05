@@ -203,6 +203,7 @@ applicator,stjöku
 apply,bera á
 appoint,tilnefna
 appropriate,viðeigandi
+approximation methodology,nálgunaraðferðum
 aquaculture,fiskeldi
 Aquarius,Vatnsberi
 áramótaskaup, áramótaskaup, not slang
@@ -407,6 +408,8 @@ berth,rúmklefi
 beside,við hliðina á
 bespoke,sérsníða
 best estimate, matskennd fjáhæð
+best fit,kjörstærð
+best number,kjörstærð
 better,skárri
 bias,eftirlæti,slang
 bibliography,heimildaöflun,not slang
@@ -503,9 +506,11 @@ brazen,ósvífinn
 brazen,blygðunarlaus
 brazier,glóðarpanna
 brazier,messingssmiður
+break,temja
 breakdown,bilun
 breakdown truck,kranabíla
 break free, sleit
+break in,temja
 brill type tagger,markari brills
 brilliant,framúrskarandi
 brink,brún
@@ -683,6 +688,10 @@ chance,handahófskenndur
 chance,handshófskenndur
 change of measure,málskipti
 chaos, þvögunni
+character count,táknfjöldi
+character count,táknafjöldi
+character set,táknforða
+character string,táknastrengi
 chard,silfurbeðja
 chard,blaðbeta
 charge,kæra
@@ -731,6 +740,7 @@ chunk,bagga
 chunk,baggi
 chunk,hlunkur
 chunking,böggun
+chute,renna
 cigar,vindill
 circular,hringlaga
 citizenship,ríkisfang
@@ -775,6 +785,7 @@ clove,negull
 clustering,þyrpa
 clustering,þyrping
 coach, áætlunarbíl
+coast,renna
 coating,húðun
 cobra,gleraugnaslanga
 cocksure,rogginn
@@ -913,6 +924,7 @@ conversation,samræða
 cool,svalur
 coolant,frostlögur
 co-occurrence features,grenndarþættir
+co-occurrence frequency,samtíðni
 cook,matreiða
 cooperation,samhjálp
 co-payment,meðlag
@@ -1033,6 +1045,7 @@ complex,samsettur
 complex,margbrotinn
 compound word,samsett orð
 composition,tónverk
+confine,einskorðum
 convenient,handhægur
 copy fee,útskriftargjald
 cottage cheese,kotasæla
@@ -1214,6 +1227,7 @@ depressed,niðurdreginn
 design,snið
 designate,tilnefna
 desirable,æskilegur
+desirable,fýsilegt
 desire,löngun
 despair,örvænta
 despise,fyrirlíta
@@ -1262,6 +1276,7 @@ didn't like the look of it,leist ekki á blikuna
 diet,kúr
 difficult, örðugt
 difficult,stirður
+difficulty,örðugleiki
 digital humanities,stafræn hugvísindi
 digital library,stafrænt bókasafn
 dignity,reisn
@@ -1315,6 +1330,7 @@ disturb,raska
 disturbance,rask
 disruption,rask
 disrupt,raska
+distribution component,dreifnisliðurinn
 district,umdæmi
 ditch,skrópa
 ditch,skurður
@@ -1855,6 +1871,7 @@ glottis,raddglufuna
 glucose,glúcósi
 glucose,þrúgusykur
 glued,líming
+gluttonous,gráðugri
 goal-directed,ofansækinn
 goblin,svartálfur
 Golden Retriever,Gullinsækir
@@ -1894,6 +1911,7 @@ great white shark,hvítháfur
 great white shark,hvíthákarl
 greedy, ágjarn
 greedy,frekur
+greedy gráðugri
 greenhorn,grænjaxl
 green plover,vepja
 grieve,syrgja
@@ -1925,6 +1943,7 @@ guinea pig,naggrís
 guitar pick,gítarnögl
 gullet,kok
 gutter,ræsi
+gutter,renna
 gun,hólkur,slang
 gurgle,gutlar
 gust,vindhviða
@@ -1934,6 +1953,7 @@ gymnastics,leikfimi
 gypsy,síguani
 gyrfalcon,valur
 gyrfalcon,fálki
+habituate,temja
 hagwon,frístund
 haircut,klipping
 hairpin,hárnál
@@ -2576,6 +2596,7 @@ mediation commission,ríkissáttasemjari
 mediation commissioner,ríkissáttasemjari
 medley,syrpa
 medley swimming,fjórsund
+melt,renna
 melted,bræddur
 membrane,himna
 membranes,himnur
@@ -2591,6 +2612,7 @@ mentally disabled,þroskaheftur
 mention,vikið að
 measles,mislingar
 merge,sameignast
+merge,renna saman
 merry,kátur
 messing with,stríða
 meta analysis,fjölgreining
@@ -2601,6 +2623,7 @@ meteor shower,loftsteinadrífa
 meters above mean sea level, metar hæð yfir sjávarmáli
 meters above mean sea level,m.h.y.s.
 methane gas,jarðgas
+method of approximation,nálgunaraðferðum
 meticulous,vandvirkur
 metonymy,nafnskipti
 microbe,gerill
@@ -3251,6 +3274,7 @@ probabilistic context-free grammars,líkindafræðilegar samhengisfrjálsar mál
 probabilistic parsing,líkindaþáttun
 probabilistic tagging,líkindamörkun
 probiotic,góðgerill
+problem,örðugleiki
 procedure,aðgerð
 processed,unninn
 processed foods,unnin matvæli
@@ -3565,6 +3589,7 @@ rule-based tagger,reglumarkari
 ruling,úrskurður
 run,rása
 run into,rekast
+run together,renna saman
 running shoes,hlaupaskór
 running word,lesmálsorð
 runs out,þrjóta
@@ -3831,6 +3856,7 @@ skim milk,undanrenna
 skimmed milk,undanrenna
 skin,hörunds
 skip,skoppa
+skipgram,skoppstæða
 skirt,jaðar
 skive,skrópa
 sky,himinn
@@ -4108,6 +4134,7 @@ stones,grjóti
 stoned,skakkur,slang
 stop epenthesis,lokhljóðsinnskot
 stop, nam staður
+stop,stöðvi
 stopper,tappi
 stopwatch,skeiðklukka
 stopword,stopporð
@@ -4247,6 +4274,9 @@ swollen,bólginn
 swoon,öngvit
 swordfish,sverðfiskur
 syllable,atkvæði
+symbol count,táknfjöldi
+symbol count,táknafjöldi
+symbol sequence,táknastrengi
 syndrome,heilkenni
 syntactic generation,setningagerving
 syntactic parsing,setningaleg þáttun
@@ -4270,10 +4300,12 @@ take-off,flugtak
 take off,fara úr
 takes place,ske
 talkative,málglaður
+tame,temja
 tampon,tíðatappar
 tapestry,veggteppi
 tapir,tapír
 tap off,hólkur
+target function,markfallið
 target language,markmál
 task-specific module,sérhæfð forritseining
 task,verkefni
@@ -4476,6 +4508,7 @@ traffic safety fee,umferðaröryggisgjald
 trailer,hjólhýsi
 trailer,húsvagn
 trailer trash,hvítt hjólhýsapakk
+train,temja
 trainers,strigaskór
 trainers,æfingaskór
 training corpus,þjálfunarmálheild
@@ -4629,6 +4662,8 @@ valetudinarian, óhraustur
 valour,hreysti
 value-added tax (VAT),virðisaukaskattur
 variance,dreifitala
+variance component,dreifniliður
+variance component,dreifnisliðurinn
 variant,tilbrigði
 variation,tilbrigði
 vat,ker
@@ -4682,6 +4717,7 @@ volcano,gos
 volcano,eldfjall
 volley,dempa
 volume,rúmmál
+voracious,gráðugri
 vowel,sérhljóð
 v-sit,hávinkill
 walkie-talkie,talstöð
