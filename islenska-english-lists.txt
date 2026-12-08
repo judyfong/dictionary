@@ -7,3 +7,4 @@ classes/business-law.csv
 classes/finance-i.csv
 classes/rekstrarbokhald.csv
 rsk.csv
+samraemt-prof.csv
