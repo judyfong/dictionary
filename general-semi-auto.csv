@@ -69,6 +69,8 @@ accessible,tiltækt
 accidental gap,tilviljunargat
 accident,óhappatilvík
 accident,tilviljun
+acclimatization,ílending
+acclimatization,umhverfisaðlögun
 accompany,fara með
 accompany,fer með
 accompany,flytja
@@ -193,6 +195,13 @@ advantage,forskot
 advantage,hagur
 advantage,högum
 advantage,í hag
+advent calendae cubby,poki
+advent calendar cubby,hólf
+advent calendar cubby,pakki
+advent calendar cubby,poki
+advent calendar flap,gluggi
+advent calendar flap,lúga
+advent calendar prize,gjöf
 advent,tilkomu
 advertise,framfæri
 aesthete,fagurkeri
@@ -230,6 +239,7 @@ agreements must be kept,pacta sunt servanda
 agreements must be kept,samningar skulu standa
 agree,semja
 ahead,á undan
+ahead,fram
 ahead,framundan
 ahead of,fram fyrir
 aid,dugir
@@ -262,6 +272,7 @@ alimony,meðlags
 a little bit,svolitlum
 a little,svolitlum
 … all at once,... í einum spreng
+all,deili
 allegation,framburður
 alleged daughter,laundóttir
 alleged,meintur
@@ -291,6 +302,7 @@ alongside,jafnframt
 a lot,gríðarlegu
 a lot,tiltölulega mikið
 alpine skiing,alpagreinar
+altered state,víma
 alternately,víxli
 alternating,til skiptis
 although,þó að
@@ -443,6 +455,7 @@ approach,framsetning
 appropriate,séð
 appropriate,tilheyrir
 appropriate,viðeigandi
+approximation methodology,nálgunaraðferðum
 APR,árleg hlutfallstala kostnaðar
 aquaculture,fiskeldi
 Aquarius,Vatnsberi
@@ -515,6 +528,7 @@ as,enda
 asexuality,eikynhneigð
 as follows,eftirfarandi
 ask,biðja
+asked,aðspurður
 askew,skáhallt
 askew,skáhalt
 ask follow-up questions,spyrja meira út af svarið
@@ -589,6 +603,7 @@ atmosphere,yfirbragð
 at odds with,brjóti í bága
 atomic number,sætistala
 atoms,frumeindirnar
+at once,jafnóðum
 at once,jafnskjótt
 at once,þegar í stað
 a trim,snyrting á toppi
@@ -664,6 +679,7 @@ awareness,vitund
 awful,agalegur
 awfully,ægilega
 awfully,illilega
+awkward,hvatvís
 awkwardly,klaufalega
 awkwardly worded,stirður
 awning,skyggni
@@ -717,6 +733,7 @@ balsamic vinegar,balsamedik
 Baltic Sea,Eystrasalt
 Baltimore oriole,álmkraki
 banality,flatneskja
+band,ól
 band,sveit
 banger,bíldruslu
 bank director,bankastjóri
@@ -766,6 +783,7 @@ basis,grundvöllur
 bas-relief,lágmynd
 batch level,lotustig
 bat,kylfa
+baton,strimill
 battered,kraminn
 battery,geyminn
 battle,bardagi
@@ -812,6 +830,8 @@ be customary,tíðkast
 bedbug,veggjalús
 be dead meat,vera búinn að vera
 be deemed,teljist
+be disrupted,raskast
+be disturbed,raskast
 be done for,vera búinn að vera
 bed,reit
 bed,rekkja
@@ -825,6 +845,7 @@ bedwetting,að pissa undir
 bee-eaters,svelgir
 beeper,símboðinn
 be fitting,tilheyrir
+be forced,neyðist
 before 18 years old,fyrir 18 ára
 before,á undan
 before,framan af
@@ -864,7 +885,9 @@ belong,tilheyri
 belong,tilheyrir
 be lowered slowly,síga
 below,innan við
+belt,belti
 beluga,mjaldur
+be made,neyðist
 be moved to tears,klökkna
 benchmarking,hagnýtra viðmiða
 benchmarking,hagnýt viðmið
@@ -900,6 +923,8 @@ beside,við hliðina á
 bespoke,sérsníða
 be,standa
 best estimate,matskennd fjáhæð
+best fit,kjörstærð
+best number,kjörstærð
 be suitable,á við
 be sunk,vera búinn að vera
 be the cause of,valda
@@ -979,6 +1004,7 @@ blood relationship,sifjar
 blood vessel,æð
 blow away,fjúka
 blow,högg
+blow,þeyta
 bluebell,bláklukkur
 blue cheese,blámygluostur
 blue cheese,gráðaostur
@@ -1018,6 +1044,7 @@ bombast,mont
 bondage,ánauð
 bone-weary,þrekaður
 bonus pater,góðir og skynsamir menn
+book,heftisins
 booking,bókun
 booking fee,borðhaldsgjald
 bookkeepers,bókarar
@@ -1078,7 +1105,9 @@ breakdown,bilun
 breakdown truck,kranabíla
 break-even,skurðpunkt tekna og gjalda
 break free,sleit
+break in,temja
 break,riftunar
+break,temja
 breathless,mæði
 breathless,móður
 breath of life,líftóruna
@@ -1105,15 +1134,18 @@ bristle,stinnt hár
 brittle,brothætt
 brittle,stökkur
 broaden,breikka
+broad,víðáttumikinn
 broad,víðtækara
 broccoli,brokkoli
 broccoli,spergilkál
 broccoli,sprotakál
+broke down,slitna upp
 broken,bilun
 broken,bjagaður
 broken down,vélarvana
 brokerage account,vörslureikningur
 brokers,miðlar
+broke,slitna
 brooch,brjóstnál
 brood,krakkaskari
 broom,lyng
@@ -1165,6 +1197,7 @@ burning,sviði
 burn,logar
 burst,gusa
 bury,grafa
+bury,gróf
 bushfire,sinueldur
 bush,runni
 business,bransi
@@ -1198,6 +1231,7 @@ cable,taug
 cabling,raflögn
 cachexia,kröm
 cage,búr
+cahier,kompa
 caiques,seglskip
 cake,terta
 calculated,reiknast
@@ -1278,6 +1312,7 @@ carefully,kyrfilega
 carefulness,aðgát
 carefulness,árvekni
 careful,varkár
+careful,varkára
 caregivers,umönnunaraðila
 carelessness,gáleysi
 carelessness,handvömm
@@ -1320,6 +1355,7 @@ carved,ristur
 carved,útskorinn
 carve,rista
 carving,rista
+case,hulstur
 case law,dómvenju
 case precedents,dómvenju
 case,ver
@@ -1359,6 +1395,7 @@ caution,árvekni
 caution,forsjá
 cautiously,varfærnislega
 cautious,varkár
+cautious,varkára
 cavalier,áhyggjulaus
 cavalier,kæruleysislegur
 cavalier,mikillátur
@@ -1397,6 +1434,8 @@ champagne,kampavín
 champing at the bit,hlypi kapp í kinn
 chance,færi
 chance,forvöð
+chance,handahófskenndur
+chance,handshófskenndur
 chance it,hætt á
 chance,möguleika
 chance,tilviljun
@@ -1406,10 +1445,14 @@ change,snúast
 channel,stokknum
 chaos,þvögunni
 chapstick,varasalvi
+character count,táknafjöldi
+character count,táknfjöldi
 character,eðli
 characteristic,eiginleika
 characteristic,eiginleiki
 characteristic,eiginleikunum
+character set,táknforða
+character string,táknastrengi
 chard,blaðbeta
 chard,silfurbeðja
 charge,gjaldfæra
@@ -1472,6 +1515,8 @@ chisel,meitill
 Chi-square,kí-kvaðrat
 chit-chat,málalengingar
 chloramines,klóramín
+chlorophyll,blaðgræna
+chloroplast,grænukorn
 chocoholic,súkkulaðisjúklingur
 chocolates,konfekt
 chocolate thumbprint cookies,spesíur
@@ -1496,6 +1541,7 @@ chunk,baggi
 chunk,hlunkur
 chunking,böggun
 chute,lyftustokkinn
+chute,renna
 cigar,vindill
 circular,hringlaga
 circumstances,hagur
@@ -1593,6 +1639,7 @@ cluster,hvirfing
 clustering,þyrpa
 clustering,þyrping
 coach,áætlunarbíl
+coast,renna
 coating,húðun
 cobra,gleraugnaslanga
 cocksure,rogginn
@@ -1640,6 +1687,7 @@ collapse,hrynja
 collapse,lét undan
 collarbone,viðbein
 collar,hólkur
+collar,ól
 collateral,veði
 collect,afla
 collect,innheimtist
@@ -1658,6 +1706,8 @@ colomn,súla
 colorful,litadýrð
 colossus,bákn
 colostomy bag,hægðapoki
+colourant,litarefni
+colourful,litríkt
 colt,foli
 column,pistill
 column,súla
@@ -1669,6 +1719,7 @@ comb,kemba
 come about,koma til sögunnar
 come about,tilkomin
 come along,slást
+come apart,slitna
 come back,skila sér
 comedy,gamanmynd
 come into the picture,koma til sögunnar
@@ -1819,6 +1870,7 @@ confidence limit,öryggisbil
 confidence limit,öryggismörk
 confidentiality,trúnaður
 confined,þröngur
+confine,einskorðum
 confirmation,fermingu
 confirm,skera úr
 conflicts of interest,hagsmunaárekstra
@@ -1921,6 +1973,7 @@ conversion costs,vinnslukostnaðar
 convex,kúptur
 convinced,sannfærð
 co-occurrence features,grenndarþættir
+co-occurrence frequency,samtíðni
 cooking,eldamennskuna
 cooking,matseldina
 cook,matreiða
@@ -2060,6 +2113,7 @@ cradle,vöggu
 crafting,föndur
 cramp,krampi
 crampons,mannbroddar
+cramps,tíðaverkir
 crank,sveifasett
 craps,sjö-ellefu
 crashed,skollið
@@ -2078,6 +2132,7 @@ crazy,óður
 creak,marra
 creaky,brakandi
 cream,áburður
+creaper,læðingi
 crease,brot
 crease,felling
 crease,fellingar
@@ -2093,6 +2148,7 @@ creditor hierarchy,skuldaröðinni
 creditor,kröfuhafi
 creditor,lánardrottinn
 credits,kredilistinn
+creeper,læðingi
 creep,læðast
 creep,skríða
 creepy-crawlies,pöddur
@@ -2155,6 +2211,7 @@ crush,mala
 crush,mannþröng
 Crux,Suðurkrossinum
 crypto-asset,sýndareigna
+cubbyhole,kompa
 cuckoo,gaukurinn
 cucumber,agúrka
 cucumber,gúrka
@@ -2208,6 +2265,7 @@ custom,réttarvenja
 cut,hunsa
 cuticle,annögl
 cutoff rate,ávöxtunarkrafa
+cut off,slitna
 cut,saxa
 cut,skera
 cut,skerðingu
@@ -2218,6 +2276,7 @@ CVP cost-volume-profit analysis,núllpunktsgreining
 cyan,blágrænn
 cylinder,hólkur
 daddy's girl,pabbastelpa
+dad,föður
 dad joke,fimmaurabrandari
 daffodil,páskalilja
 daily routine,daglegri rútínu
@@ -2329,6 +2388,7 @@ decorum,háttprýði
 decorum,háttvísi
 decorum,velsæmi
 decrease by how much,dragast mikið saman
+decree,úrskurður
 dedicate,tileinka
 deed,afsal
 deed,athafna
@@ -2464,6 +2524,7 @@ deserved,eiga skilið
 designate,tilnefna
 design,snið
 desirable,æskilegur
+desirable,fýsilegt
 desire,löngun
 desktop,borðtölvur
 despair,örvænta
@@ -2478,6 +2539,7 @@ dessert,eftirmatur
 dessert,eftirréttur
 destroy,granda
 destruction,förgun
+details,deili
 detail,smáatriði
 detective,spæjari
 deteriorate,dala
@@ -2549,12 +2611,15 @@ differing,mismunandi
 difficult,örðugt
 difficult,stirður
 difficult to pass,ógreiðfær
+difficulty,örðugleiki
 difficulty,örðugleikum
 dig,grafa
 digital humanities,stafræn hugvísindi
 digital library,stafrænt bókasafn
 dignity,reisn
+dike,berggangur
 dike,díki
+dike,gangur
 dilate,glenna
 dilate,stæra
 dilate,víkka
@@ -2614,6 +2679,7 @@ disclosure,uppljóstrun
 discomfort,óþægindi
 discompose,raska
 disconnect,aftengið ykkur
+disconnect,slitna
 discount,áföllum
 discount,afslattur
 discounting,afvöxtun
@@ -2626,6 +2692,7 @@ discourse,orðræða
 discourse,orðræðum
 discourse,samræður
 discover,komist að
+discreet,varkára
 discrepancy,misræmi
 discrete,aðgreindum
 discrete,aðgreindur
@@ -2670,6 +2737,7 @@ dissolution of parliament,þingrofi
 distance,fjarska
 distance,tilsýndar
 distance,vegalengd
+distant consequence,fjarlæga afleiðingu
 distant sound,ómur
 distinct,aðgreindum
 distinct,aðgreindur
@@ -2680,6 +2748,8 @@ distract,dreifa
 distraction,leiðsla
 distribute,dreifa
 distribute,útdeildi
+distribution component,dreifniliður
+distribution component,dreifnisliðurinn
 distribution,ráðstöfunar
 distribution,útburður
 district attorney,saksóknari
@@ -2780,6 +2850,7 @@ draw a clear line,draga skýrmörk
 draw a quick breath as when surprised,súpa hveljur
 drawback,galla
 draw,beint
+draw,lét teyma
 draw one's last,geispa golunni
 draw,teyma
 dread,fælni
@@ -2860,6 +2931,8 @@ DVT,djúpbláæðarstorka
 DVT,djúplæg bláæðarstorka
 DVT,segamyndun í djúpum bláæðum
 dwindle,dala
+dyke,berggangur
+dyke,gangur
 dyke,síki
 dyke,skurð
 dyke,skurður
@@ -2945,6 +3018,8 @@ EFF%,virkir vextir
 EFTA Surveillance Authority (ESA),EFtirlitsstofnun EFTA
 egocentric,sjálfsmiðuð
 egotistical,eigingjarnan
+elastic band,teygja
+elasticity,teygja
 elbow,hnippa í
 elderberry,ylliber
 e-learning environments,fjarnámsumhverfi
@@ -2967,6 +3042,7 @@ eloquent,mælskur
 embedding,greyping
 embodiment,holdgervingur
 embossed,upphleypt
+embrace,faðmur
 embroidered,bróderaður
 embryo,fósturvísir
 embryo,kím
@@ -2976,6 +3052,7 @@ Emergency Act,neyðarlögin lög nr. 125/2008
 emergency law,bráðabirðalög
 emerge,skila sér
 emerging computing paradigms,uppkomandi viðmið í tölvun
+eminent domain,eignarnám
 emit,stafar
 emojis,broskallar
 emotion,geðshæring
@@ -3023,6 +3100,8 @@ endorsement,áritun
 endorser,ábekingar
 endospore,dvalargró
 endowed,búa yfir
+ends,þrjóta
+ends,þrýtur
 end up,ratað
 endurance,þol
 endurance,þrek
@@ -3066,6 +3145,9 @@ entry,bókun
 enumerate,teljið upp
 envelope,umvafðar
 envious,öfundsjúk
+environmental adaptation,aðlögun að umhverfi
+environmental adaptation,ílending
+environmental adaptation,umhverfisaðlögun
 envy,öfund
 envy,öfundarefni
 envy,öfundsýki
@@ -3104,6 +3186,7 @@ error,skekkjur
 escape plan,flóttaleiðir
 escape,sleppa
 escape,slyppu
+escavation,gryfja
 eschew,forðist
 escort,fylgdarmaður
 especially,aðallega
@@ -3171,6 +3254,7 @@ example-based translation,dæmabyggð þýðing
 example,fordæmi
 example resource exercise,dæmaæfing
 excavate,grafa
+excavate,gróf
 excavation,gryfja
 excellence,ágæti
 excellence,yfirburðir
@@ -3199,6 +3283,7 @@ execute,framkvæmir
 execution,fullnustugerðir
 executive branch,framkvæmdarvaldinn
 executive power,framkvæmdarvaldinn
+exempt,undanþiggja
 exercise bars,rimlar
 exercise,fer með
 exert,beita
@@ -3212,6 +3297,7 @@ existed during the adoption,staðið að setningu
 existence,tilvistar
 exists,liggi fyrir
 ex officio,embættisnafni
+expansive,víðáttumikinn
 expect,búast
 expedite,skjótur
 expeditious,skjótur
@@ -3249,6 +3335,7 @@ expression,orðatiltæki
 expression,orðtak
 expression,svipleiftri
 express,orða
+expropriation,eignarnám
 extend,byggju við
 extended play,stuttskífa
 extension,viðbyggingar
@@ -3299,6 +3386,7 @@ failure,bilun
 faint,daufur
 fainting attack,yfirliðakast
 faint,í yfirlið
+faint memory,rámar í
 faint,öngvit
 fairly,nokkrum
 fairness,réttlæta
@@ -3346,6 +3434,9 @@ fatal blow,banasár
 fate,afdrif
 fate,örlög
 father and son,feðgar
+father,föður
+fathom,faðmur
+fathom,mælieiningur
 fatigued,þrekaður
 fat sausage,bjúga
 fat,sver
@@ -3391,6 +3482,7 @@ ferrule,hólkur
 fertility,frjósemi
 fertilizer,áburður
 fervor,ákefð
+fetters,læðingi
 few and far between,ekki á hverju strái
 fez,tyrknesk húfa
 fiancé,unnusti
@@ -3556,6 +3648,7 @@ flicker,flökti
 flight,flótti
 flight time,flugþol
 fling,grýttu
+fling,þeyta
 floaters,augngrugg
 floaters,blettir
 float,flaut
@@ -3659,6 +3752,7 @@ fortunately,sem betur fór
 fortune cookie,spádómskaka
 forward,áleiðis
 forward chaining,framkeðjun
+forward,fram
 fossil,steinrunninn
 foul language,fúkyrði
 foul smell,fnykur
@@ -3697,6 +3791,8 @@ freshen up,fríska upp á
 freshly baked,nýbakaður
 freshman,busi
 freshman,nýnemi
+fresh,nýja
+fresh,nýr
 fricativization,önghljóðun
 friday,fössari
 fried,spælt
@@ -3765,6 +3861,10 @@ future value,framtíðarvirði
 future value,framvirði
 FV,framtíðarvirði
 fyrr um daginn,earlier in the day
+gable,bæjarþil
+gable,gafl
+gable,hlíð
+gable,húsgafl
 gadget,græja
 gadget,græjum
 gaggle of kids,krakkaskari
@@ -3923,6 +4023,7 @@ glottis,raddglufuna
 glucose,glúcósi
 glucose,þrúgusykur
 glued,líming
+gluttonous,gráðugri
 goal-directed,ofansækinn
 goalie protective equipment,markmannshlífar
 goals,stefnu
@@ -3935,6 +4036,7 @@ go haywire,farið úr skorðum
 go haywire,úr skorðum
 go hungry,svelta
 go in direct provocation to,ganga í berhögg við
+go into debt,skuldsetja
 gold bars,gullstengur
 golden cross association,sameiningargullkrossinn
 Golden Retriever,Gullinsækir
@@ -3948,6 +4050,7 @@ good luck,gæfa
 good time,stuð
 good use,nýtast
 go on,áfram með smjörið
+go on,héldist
 gooseberry,blæjuber
 gooseberry,stikilber
 goosebumps,gæsahúð
@@ -3983,6 +4086,7 @@ graphical user interface,myndrænt viðmót
 grasp,tileinka
 grassy plain,flötum
 grateful and excited,snortinn
+gravel pit,gryfja
 grave,þungbúinn
 gravid,þunguð
 gravlax,graflax
@@ -3996,6 +4100,7 @@ great white shark,hvítháfur
 great white shark,hvíthákarl
 greedy,ágjarn
 greedy,frekur
+greedy,gráðugri
 greenhorn,græningjarnir
 greenhorn,grænjaxl
 green,óreyndum
@@ -4077,6 +4182,7 @@ gut flora,þarmaflóra
 gut,slægja
 guts,þarma
 gutter,ræsi
+gutter,renna
 gutting,aðgerð
 gut,þörmum
 gymnastics,leikfimi
@@ -4086,6 +4192,7 @@ gyrfalcon,fálki
 gyrfalcon,valur
 habits,líferni
 habit,tamt
+habituate,temja
 habit,vanda
 had been completed,höfðu verið unnar
 had not anticipated,kom á óvart
@@ -4093,6 +4200,7 @@ had to,hlotið
 hagwon,frístund
 haircut,klipping
 hairpin,hárnál
+hairtie,teygja
 hale and hearty,heilu og höldnu
 half-dome,kúpull
 halibut,lúða
@@ -4100,6 +4208,7 @@ hallucination,ofsjónir
 halt,stöðvuð
 hand blunder,handvömm
 handle,handfang
+handle,handleika
 handle,handlék
 handle,koma til kasta
 handle,ræður við
@@ -4113,6 +4222,7 @@ hang in there,harka af sér
 hangnail,annögl
 hangnail,fénögl
 haphazardous,ófínn
+happen,bera fyrir sig
 happen,ske
 happily,sem betur fer
 happiness,sæla
@@ -4130,6 +4240,7 @@ harmful act,tjónsverknaðinn
 harm,mein
 harmonicity,samhljóm
 harmonics,hljómfræðina
+harm to health,heilsutjóns
 harsh,harkalegt
 harshness,hörkunni
 hartshorn,hjartarsalt
@@ -4143,6 +4254,7 @@ Háskólatorg,Háskólatorg
 hassle,óþægindi
 haste,óðagoti
 has time for,komist að
+hatch,lúga
 hate,hötum
 haughtiness,reigingur
 haughty,þóttafullur
@@ -4227,6 +4339,7 @@ high quality,úrvals
 high-ranking,æðri
 high-rise,háhýsi
 high-tech,tæknivæddari
+high,víma
 highway,þjóðvegur
 hiking shoes,gönguskór
 hiking trail,gönguleið
@@ -4357,6 +4470,7 @@ hungry,fíkinn
 hungry,sólginn
 hunt,ofsækja
 hurdle rate,ávöxtunarkrafa
+hurl,þeyta
 hurry,herða
 hurt,hrekktur
 hurt,hvekktur
@@ -4376,6 +4490,8 @@ hypnic jerks,vöðvakippirnir
 hypochondriac,ímyndunarveik
 hypocrisy,hræsni
 hypocrite,hræsnari
+hypothalamus,undirstúka
+hypothesis,tilgáta
 hysterectomy,legnám
 hysterical,móðursjúkur
 iceberg lettuce,íssalat
@@ -4388,6 +4504,7 @@ Iceland moss,fjallagrös
 ice tray,ísmolaform
 ice tray,klakaform
 icy cold,svellkaldur
+ID card,nafnskírteini
 idea,hugtak
 idea,hugtök
 ideal,bjartsýnn
@@ -4399,6 +4516,7 @@ identical,samhljóða
 identical twin,eineggja tvíburi
 identification number,kennitala
 identified,greinist
+identity card,nafnskírteini
 identity verification,sannreyning upplýsinga
 idiom,orðtak
 idiot,bjálfi
@@ -4412,6 +4530,7 @@ id number,kennitala
 I do not feel,ég finn ekki fyrir
 I encourage you to do it,um að gera
 I feel some,ég finn fyrir þó nokkrum
+if so happens,bera fyrir sig
 if that is the case,séu þau það
 if they are so,séu þau það
 if you don't mind,ef þér er sama
@@ -4437,6 +4556,7 @@ imitate,líkja
 immaculate,óaðfinnanleg
 immediate,án tafar
 immediately,í einum grænum
+immediately,jafnóðum
 immediately,um leið
 immediately,umsvifalaust
 immediately,þegar í stað
@@ -4479,6 +4599,7 @@ improvement,úrbóta
 improvisation,spuni
 impudent,kræfur
 impudent,ósvífinn
+impulsive,hvatvís
 in a big way,stíll
 in-action,athafnaleysi
 inactivity,athafnaleysi
@@ -4493,6 +4614,7 @@ inauguration,vígsla
 in bad faith,grandsamur
 inbreeding,innrækt
 in brief,stuttu máli
+incandescent light bulb,glópera
 incapable,ófær
 incapacitated,ólögráða
 incapacity,vanhæfni
@@ -4520,6 +4642,7 @@ income statement,rekstrarreikningur
 income tax,tekjuskattur
 income,tekjur
 income,tekjurnar
+income,tekna
 incompetent,ólögráða
 incompetent,vanhæfan
 incomplete,ófullgerðar
@@ -4536,6 +4659,7 @@ increasingly,í síauknum mæli
 incredible,ótrúlegur
 incremental analysis,jaðargreining
 incurred,áfallinn
+indebt,skuldsetja
 indefensible,óforsvaranleg
 independent living retirement home,íbúðarkjarna
 independent,óháður
@@ -4558,6 +4682,7 @@ individual word speech recogniser,stakorðagreinir
 individual word speech recognizer,stakorðagreinir
 in-domain,innan óðals
 indubitable,ótvírætt
+induce,lét teyma
 inducer,vaki
 induce,teyma
 inductive logic programming,aðleiðsluleg rökforritun
@@ -4673,6 +4798,7 @@ insolvency ruling,gjaldþrotaúrskurðar
 insomnia,svefnleysi
 inspection,skoðun
 installation,lögn
+installation,lögnin
 installment,hefti
 installments agreement,raðgreiðslusamingur
 installments,raðir
@@ -4763,9 +4889,11 @@ in this quarter,í viðkomandi ársfjórðungi
 intimacy,nánd
 in time,í takt
 intimidate,hræða
+into,fram
 intone,kveðið
 into,ofan
 in total,solidarísk
+intoxication,víma
 intranet,innranet
 introduce,innleiða
 introducer,flytjendum
@@ -4779,6 +4907,7 @@ invalidate,ónýting
 invalid,ógildum
 invalid,ógildur
 invariably,iðulega
+invasive,ílendur
 inventoriable costs,birðakostnaður
 inventory,lausafjármunum
 inventory turnover ratio,veltuhraði birgða
@@ -4813,6 +4942,7 @@ is around the corner,standa fyrir dyrum
 is done,standa klár
 is finished,leysist
 island,eyland
+island,eynni
 isolated word recognizer,stakorðagreinir
 isolated word speech recognition,stakorðagreining
 isolate,einangrum
@@ -4864,6 +4994,7 @@ jogging,skokk
 jog,skokk
 jog,skokka
 joined,samskeytin
+join hands,taka höndum saman
 join in the fun,slást í för með
 join,skeyta
 join,slást
@@ -4887,6 +5018,7 @@ jostle,hrinda
 jostling,mannþröng
 journal entries,dagbókarfærslan
 jovial,kátur
+judgement,úrskurður
 judgment,kveðið
 judicative,dómstóll
 judicial trial,réttarhaldið
@@ -4957,6 +5089,7 @@ knock her out,slá hana út
 knock out,rota
 know how,kunna
 knowingly,vísvitandi
+know it,kunna deili á
 know,kunni
 knowledgeable,kunnugt
 knowledge discovery,þekkingaröflun
@@ -4969,8 +5102,10 @@ knowledge,vitund
 know like the back of one's hand,kunna upp á tíu
 know like the back of one's hands,kunna upp á sína tíu fingur
 known,kunna
+know of,kunna deili á
 know throughly,kunna upp á sína tíu fingur
 know throughly,kunna upp á tíu
+know what it is,kunna deili á
 kudos,fá prik
 label,mark
 label,merkja
@@ -5094,8 +5229,10 @@ Lazy-legs,letihaugurinn
 lazy,letilegur
 lazy,lygn
 lead,blý
+lead by the reins,lét teyma
 lead by the reins,teyma
 leader,leiðari
+leader of the country,þjóðhöfðingi
 leadership,forysta
 leading,leiðandi
 lead,leiða
@@ -5247,6 +5384,7 @@ like clockwork,greiðlega
 like,fíla
 likely consequences,sennileg afleiðing
 likely,sennilegar
+likvely,litríkt
 lilac breasted roller,stélhrani
 lilac,sýrena
 lilac,sýringa
@@ -5286,6 +5424,7 @@ little cakes,klatti
 little creek,lækjarspræna
 little girl,skotta
 lived through,upplifað
+lively,litríkt
 liver,lifur
 livestock,búfé
 living quarters,vistavera
@@ -5297,7 +5436,15 @@ loan word,lánsorð
 loan word,sletta
 loan word,tökuorð
 loaves of bread,brauðhleifa
+lobe,deild
+lobe,geiri
+lobe,kambur
+lobe,lópa
+lobe,lykkja
+lobe,sepi
+lobe,snepill
 localisation expert,staðfæringarsérfræðingur
+location,afstaða
 lock of hair,lokka
 lodging,híbýli
 lodging,hýsing
@@ -5358,7 +5505,9 @@ luminous,sjálflýsandi
 lump sum,ein greiðsla
 lunacy,vitfirring
 lunar eclipse,tunglmyrkvi
+lured,lokkað
 lure,lokka
+lure,lokkaði
 lures,ögn
 luster,slikja
 lusty,öflugu
@@ -5443,6 +5592,7 @@ malicious,illviljaður
 malinger,skrópa
 malnourishment,kröm
 malocclusion,tannskekkja
+manacles,læðingi
 manage,annast
 management of business,negotiorum gestio
 management of business,óbeðinn erindisrekstur
@@ -5595,6 +5745,7 @@ melancholy,depurðar
 melancholy,þyngsli
 melted,bræddur
 melted,leyst upp
+melt,renna
 members bear liability directly,bein ábyrgð í félögum
 membrane,himna
 membranes,himnur
@@ -5604,7 +5755,9 @@ menace,ógnun
 mend,gera við
 meninges,heilahimnu
 men's health doctor,þvagfæralæknisfræði
+menstrual cramps,tíðaverkir
 menstrual cup,tíðabikar
+menstrual pain,tíðaverkir
 mental disorder,geðraskanna
 mental disorder,geðröskun
 mental disorder,geðröskunum
@@ -5618,6 +5771,7 @@ mention,framfæri
 mention,vikið að
 merchandise,varning
 merciless,óvæginn
+merge,renna saman
 merger,samruni
 merge,sameignast
 merry,kátur
@@ -5635,6 +5789,7 @@ meters above mean sea level,metar hæð yfir sjávarmáli
 meters above mean sea level,m.h.y.s.
 methane gas,jarðgas
 method,framsetning
+method of approximation,nálgunaraðferðum
 meticulous,grandvar
 meticulous,vandvirkur
 metonymy,nafnskipti
@@ -5680,6 +5835,7 @@ mishap,óhappatilvík
 mismatch,misræmi
 missed appointment fee,skropgjald
 missed appointment fee,skrópgjald
+mission,verkefni
 missive,sendibréf
 miss,ungfrú
 mistake,feill
@@ -5784,6 +5940,7 @@ most infamous,alræmdasta
 most,megnið
 most often,iðulega
 most suitable,heppilegast
+mother and son,mæðgin
 motorcycle gang,vélhjólalið
 motorscooter,skellinöðruna
 motorway,hraðbraut
@@ -5791,7 +5948,9 @@ motto,kjörorð
 moulded,steypt
 mould,móta
 mould,móti
+mountain cliff,hamrafjalli
 mountain range,fjallgarður
+mountain ridge,hamrafjalli
 mourner,líkfylgdarmaður
 mourner,syrgjandi
 mourn,sútar
@@ -5829,6 +5988,7 @@ mud,drulla
 muddy,gruggugur
 mug,krús
 multicolored,marglitur
+multi-coloured,litríkt
 multifarious,margvíslegir
 multifarious,margvíslegu
 multi-,fjöl-
@@ -5985,6 +6145,8 @@ neurotic,taugaveiklaður
 New Holland honeyeater,hunangsfugl
 new icelander,íslendingur sem var ekki fæddist á Íslandi
 new icelanders,framtíð
+new,nýja
+new,nýr
 news,fregn
 newsreader,þulur
 New York,Nýju Jórvík
@@ -6045,7 +6207,9 @@ not aligned,skakkur
 not deemed valid,ekki er tekinn
 not due for payment,ógjaldfallnar
 notebook,hefti
+notebook,kompa
 not,eigi
+notepad,kompa
 notes payable,nýja lánið
 noteworthy,verulegum
 notice,fyrirvara
@@ -6064,6 +6228,7 @@ nozzle,stútur
 NPV,hreint núvirði
 NRV%,NV%
 nuclear fusion,kjarnasamruna
+nucleus,kjarni
 nudge,hnippa í
 nugget,málmstykki
 nugget,naggur
@@ -6540,6 +6705,7 @@ period cost,tímabilskostnaður
 periodic follow-up,áfangaeftirlit
 periodic rate,tímabilsvextir
 periodic,reglubundnar
+period pain,tíðaverkir
 period,skeið
 periphery,jaðar
 perish,farast
@@ -6763,6 +6929,7 @@ portion,hlutar
 portion,hlutdeild
 portion,hluti
 portion,skammtur
+position,afstaða
 position,hagur
 position,högum
 P.O.S.,posi
@@ -6924,6 +7091,10 @@ primrose,laufeyjarlykill
 principle,meginregla
 principle,meginreglu
 principle of compositionality,blendilögmálið
+principle of equality,jafnræðisregla
+principle of equivalence,jafnræðisregla
+principle of non-discrimination,jafnræðisregla
+principle of parity,jafnræðisregla
 printout fee,útskriftargjald
 prior events,aðdragandi
 prior instance,fordæmi
@@ -6937,11 +7108,15 @@ private insurance,vátryggingar
 private life,einkahögum
 private life,friðhelgi einkalífs
 private matter,einkamál
+privilege,undanþiggja
 probabilistic context-free grammars,líkindafræðilegar samhengisfrjálsar mállýsingar
 probabilistic parsing,líkindaþáttun
 probabilistic tagging,líkindamörkun
+probable consequences,sennileg afleiðing
 probable,sennilegar
+probably consequences,sennileg afleiðing
 probiotic,góðgerill
+problem,örðugleiki
 problems,örðugleikum
 problem,vanda
 problem,vandi
@@ -7075,6 +7250,7 @@ provoke,etja
 prudence,forsjá
 prudent person,bonus pater familias
 prudent person,góður fjölskyldufaðir
+prudent,varkára
 prudery,tepruskapur
 prudery,tilgerðar-siðvendni
 prudery,uppgerðarsiðvendni
@@ -7135,6 +7311,7 @@ pushy,frekur
 put decision immediately in effect,hrinda í framkvæmd
 put forward,færa
 put forward,færi
+put into debt,skuldsetja
 put out,lafa
 Pyrex,eldföstu móti
 quail,kornhæna
@@ -7163,6 +7340,7 @@ quantum physics,skammtafræði
 quantum theory,skammtafræði
 quarrel,erjur
 quarrel,þræta
+quarry,gryfja
 quarter,ársfj.
 quarter,ársfjórðungi
 quarterly,ársfjórðung
@@ -7243,6 +7421,7 @@ rake,raka
 ram,hrútur
 ranch,búgarðinum
 ranch,búgarður
+random,handahófskenndur
 range,drægni
 ranger talk,fræðsluganga
 range,spönn
@@ -7257,6 +7436,7 @@ rare,fágætur
 rare,fátítt
 rarely travelled,fáfarinn
 rascal,þorparinn
+rash,hvatvís
 rate of exchange,gengi
 rather,frekar
 rather,fremur
@@ -7326,12 +7506,15 @@ reasons for nullification,ógildingarástæður
 reason,skynsemi
 reasons,rökstuðning
 reassure,hughreysta
+rebellious,hvatvís
 rebetika,gríska tonlist
 rebound,skoppa
 recall,afturkalla
 recall,heimt
 recall,innkallanir
 recall,lærdóm
+recalls,rámar í
+receipt,strimill
 received,tók við
 receive,taka við
 receive,viðtöku
@@ -7355,6 +7538,7 @@ recliner,hægindi
 recognition task,kennslastarf
 recognition task,kennslaverkefni
 reconcile,sætta sig
+reconciliation,afstemmingar
 reconciliation,sátt
 reconciliation sheet,samræmingarblaði
 reconstruction,viðreisn
@@ -7448,7 +7632,9 @@ relatively lot,tiltölulega mikið
 relative,tiltölu
 relative to,að miða við
 relative to,miðað við
+release from the shackles,leystir úr læðingi
 release,látnar af hendi
+release,leystir úr læðingi
 release,leystur
 relevance ranking,gildisröðun
 relevant costs,viðeigandi kostnaður
@@ -7476,6 +7662,7 @@ remedy,bót
 remember,muna
 remind,hnippa í
 remorseful,iðrandi
+remote consequence,fjarlæga afleiðingu
 remove any shadow of a doubt,ganga úr skugga um
 remove,firra
 remove,fjarlægja
@@ -7541,6 +7728,7 @@ resolution,ályktun
 resolution,upplausn
 resolve,ásetningi
 resolve,leysa úr
+resolve,leystir úr
 resort to action,grípa til athafna
 resort to,gripið til
 resound,óma
@@ -7590,6 +7778,7 @@ revenge,hefnd
 revenue side,tekjuhlið
 revenue,tekjur
 revenue,tekjurnar
+revenue,tekna
 reverberation,bergmál
 reverend,síra
 reverend,sr.
@@ -7642,11 +7831,13 @@ right to use another's land,ítak
 rigið,stirður
 rigour,hörkunni
 ringing,símhringingunni
+rings a bell,rámar í
 rinse,skola
 rinse,skolaði
 rinse,skoli
 rip open,rifna
 ripple,gára
+rip,slitna
 risk free,óhætt
 risky,óvarlega
 risky,varhugavert
@@ -7663,6 +7854,7 @@ rocker panel,síls
 rocker panel,ytra byrði á þröskuldi
 rocker panel,þröskuldur
 rockfish,karfi
+rock heap,grjóthrúguna
 Rockies,Klettafjöllin
 rock ridge,klettahrygg
 rock,rokka
@@ -7702,6 +7894,7 @@ router,ráter
 routine,venjubundin
 rowboat,árabát
 rubbed his temples,neri gagnaugun
+rubber band,teygja
 rubbish,þvættinginn
 rub,nugga
 rub,nýr
@@ -7730,6 +7923,7 @@ rules of the game,leikreglur
 rules of the game,réttarreglur
 rule,yfirráð
 ruling,úrskurðum
+ruling,úrskurður
 run contrary to,stríða
 run,framkvæmir
 run,hlaupa
@@ -7742,7 +7936,9 @@ running word,lesmálsorð
 run-of-the-mill,útjaskaða
 run,rása
 runs out,þrjóta
+runs out,þrýtur
 run,starfrækti
+run together,renna saman
 runt,örverpi
 rush hour,annatími
 rush off,rjúka
@@ -7876,8 +8072,18 @@ scrape through,skríða
 scrap man,krabbi
 scrapping,förgun
 scratched,klóraði
+scratch,hripa
+scratch,klór
+scratch,klóra
+scratch,krafsa
+scratch out,strika út
 scratch paper,rissblöð
+scratch,rifa
+scratch,rispa
+scratch,skafa
 scratch,skein
+scratch,skeina
+scratch,skrapa
 scream,vein
 scree,urð
 scrupulous,grandvar
@@ -7990,6 +8196,7 @@ set,settar
 set something in motion,rekspölur
 set,syrpa
 settle,að gera upp
+settle down,ílendast
 settled,sömdu
 settlement of accounts,uppgjör
 settlement,sátt
@@ -8016,6 +8223,7 @@ sexual intercourse,kynmök
 sexual,kynferðislega
 sexy,kynæsandi
 shackled,bundið
+shackles,læðingi
 shade,skyggni
 shake it off,harka af sér
 shakily,nötrandi
@@ -8059,6 +8267,7 @@ sheikh,sjeik
 sheik,sjeik
 shelf stable,geymsluþolnar
 shell,pilla
+shell shock,sprengjulost
 shell,skel
 shelter,skjól
 shepherd,hirðir
@@ -8195,6 +8404,7 @@ skill,færni
 skimmed milk,undanrenna
 skim milk,undanrenna
 skin,hörunds
+skipgram,skoppstæða
 skip,skoppa
 skirt,jaðar
 skive,skrópa
@@ -8210,6 +8420,7 @@ slave girl,ambátt
 slave girls,ambáttir
 slavery,þrælahald
 sleeve,hólkur
+sleeve,hulstur
 sleeve,pokahorn
 slice,geirinn
 slide from a presentation,glæra
@@ -8252,8 +8463,10 @@ slushy avalanche,krapaflóð
 sly,slóttugur
 smack,slást
 smack,smella
+small animal,krílum
 small boy,patti
 small chest,skrín
+small child,krílum
 smaller,smærri
 small invalid,smástrái
 small miserable person,örverpi
@@ -8284,6 +8497,7 @@ snarl,hreyta
 snatch,þrifist
 sneakers,strigaskónum
 sneakers,strigaskór
+sneak,læðingi
 sneak,lauma
 sneezed,hnerraði
 sneeze,hnerra
@@ -8447,9 +8661,12 @@ sperging out,stóryrði
 sperging out,viðhafa gífuryrði
 spike,broddur
 spike,gaddur
+spinal cord injury,mænuskaði
+spinal cord,mæna
 spin-dryer,þeytivinda
 spinning,spuni
 spin the bottle,flöskustútur
+spin,þeyta
 spiral,gormur
 spirited discussions,æsingaræðum
 spiritual stressors,andlegt álag
@@ -8495,6 +8712,7 @@ sprain,togna
 spray,úða
 spread,dreifa
 spread,strá
+spring bar,fjöðrunarpinni
 spring,gormur
 spring,skoppa
 spring,vatnsból
@@ -8536,10 +8754,13 @@ stake,stikuna
 stamina,þol
 stamina,þrek
 stamp,stappa
+stance,afstaða
+stand,afstaða
 standard costs,staðalkostnað
 standard costs,staðalkostnaður
 standard deviation,staðalfrávik
 standardized form,stöðluðu formi
+standardized,samræmt
 standard,mælikvarða
 standard,mælikvarði
 standard,staðall
@@ -8681,11 +8902,13 @@ stop epenthesis,lokhljóðsinnskot
 stop for a rest,æja
 stop,nam staður
 stopper,tappi
+stop,stöðvi
 stop,stöðvuð
 stopwatch,skeiðklukka
 stopword,stopporð
 stopword,váorð
 storage,varðveislu
+store receipt,strimill
 storm,óveður
 storm,vaða
 storyteller,sögumaður
@@ -8697,6 +8920,7 @@ strait,mannþröng
 strait,sund
 strangers,aðkomufólk
 strangle,kyrki
+strap,ól
 strategic,skipulagt
 strategic,skipulegur
 strategising,stefnumótun
@@ -8717,6 +8941,8 @@ strength,styrkleiki
 strength,þrek
 stress,árétta
 stretched,þandist
+stretches,teygjur
+stretch,teygja
 stretch,vegalengd
 striated muscle,rákavöðvi
 striated muscle,þverrákóttur vöðvi
@@ -8724,6 +8950,7 @@ strict,strangur
 strike,ljósta
 striking,áberandi
 strip mall,þjónustukjarna
+strip,strimill
 strive for,sóst
 strive,leitast við
 stroke,heilablóðfall
@@ -8786,6 +9013,7 @@ submarine,neðansjávar
 submarine sandwich,langloka
 submission,uppgjöfin
 submit,skila
+subordinate disqualification,undirmannavanhæfni
 subpeona,stefnt
 subsequent,eftirfarandi
 subside,lygndi
@@ -8860,6 +9088,7 @@ sunk costs,óafturkræfur kostnaður
 sunk cost,sokkinn kostnaður
 sunk costs,söguleg kostnaður
 sunk costs,sokkinn kostnaður
+sunroof,lúga
 superhot geothermal,ofurheitum jarðvarma
 superior,æðri
 superiority,yfirburðir
@@ -8901,6 +9130,7 @@ surveillance,vöktun
 survey,kanna
 survey,yfirlit
 suspected,meintur
+suspension stick,fjöðrunarpinni
 sustainability certified,sjálfbærnivottun
 sustainable,sjálfbær
 swallowed,kokgleypti
@@ -8922,6 +9152,9 @@ swollen,þrunginn
 swoon,öngvit
 swordfish,sverðfiskur
 syllable,atkvæði
+symbol count,táknafjöldi
+symbol count,táknfjöldi
+symbol sequence,táknastrengi
 synchronisation,samhæfingu
 syndrome,heilkenni
 syntactic generation,setningagerving
@@ -8985,6 +9218,7 @@ talkative,málglaður
 talkative,ræðið
 tally mark,prik
 tally,stemma
+tame,temja
 tampon,tíðatappar
 tapered,uppmjó
 tapestry,veggteppi
@@ -8992,6 +9226,7 @@ tapir,tapír
 tap off,hólkur
 tardy,síðbúnum
 targeted,markvissan
+target function,markfallið
 target language,markmál
 tariff,álagning
 task,iðja
@@ -9022,6 +9257,7 @@ teaching,kenningar
 teach,skóla
 tea infuser,tesía
 teal,urtlitur
+tear,slitna
 tease,stríða
 teasing,striðni
 tea strainer,tesía
@@ -9163,6 +9399,7 @@ thimble,fingurbjörg
 thing,hlutar
 thing,hlutur
 thing,munum
+think one remembers,rámar í
 think,telja
 thinly sliced,þunnskorinn
 thin,mjór
@@ -9222,6 +9459,7 @@ throw,efna til
 throw,henti
 throw out,vísað frá
 throw,varpa
+throw,þeyta
 thumbtack,teiknibóla
 thunderous applause,dynjandi
 thunder,skrugga
@@ -9450,6 +9688,7 @@ tough,þrautseigur
 to understand,skilja
 to use,nota
 to walk,ganga
+toward,fram
 toward oneself,í eigin garð
 towards,gagnvart
 towards the rear,aftarlega
@@ -9486,6 +9725,7 @@ training,fræðslustarfsemi
 training,fræðustarfsemi
 training set,þjálfunarsett
 training shoes,æfingaskór
+train,temja
 trait,eiginleika
 trample,troða
 tramp,umrenningur
@@ -9539,6 +9779,7 @@ trigram,þrennd
 trigram,þrístæða
 trinity,þrenning
 triphones,þrístæða
+trip,víma
 trodden,troðinn
 tropical,suðrænn
 trot,skálma
@@ -9588,6 +9829,7 @@ turnover,kruðerí
 turnover,sætabrauð
 turnover,velta
 turns,vikið
+turns,vikið að
 turquoise,blágrænn
 turquoise,grænblár
 turquoise,túrkis
@@ -9694,10 +9936,12 @@ unjustifiable,óforsvaranleg
 unkempt,úfinn
 unknowingly,óafvitandi
 unknown word guesser,giskari
+unleash,leystir úr læðingi
 unlike,frábrugðnir
 unlimited liability,ótakmörkuð ábyrgð
 unlimited liability,sjálfskuldarábyrgð
 unlimited,óskoraðan
+unmoored,slitna upp
 unpleasant,ógeðfelldur
 unpleasant,óviðfelldinn
 unpredictable,ófyrirsjáanleg
@@ -9728,6 +9972,7 @@ unusual,fátítt
 unusual,sérstaka
 unveil,afhjúpa
 unwarranted,haldlaus
+up against,bera fyrir sig
 up against,upp við
 up against,uppvið
 upcoming,á döfinni
@@ -9752,6 +9997,7 @@ usability and interface design,nytsemi og viðmótshönnun
 usable,tæk
 usage rights owner,afnotahafa
 use,afnot
+use as an excuse,bera fyrir sig
 use as a reference,styðjast við
 use as a source,styðjast við
 used goods,notaða muni
@@ -9782,6 +10028,7 @@ vacant,auður
 vacant,tómur
 vacate,rýma
 vagabonds,farandlýður
+vaguely remembers,rámar í
 valetudinarian,heilsulinur maður
 valetudinarian,óhraustur
 validity,réttmætri
@@ -9798,6 +10045,8 @@ variable cost,bk breytilegur kostnaður
 variable costs,breytilegur kostnaður
 variable indirect costs,breytilegur óbk
 variable indirect costs,breytilegur óbk (óbein kostnaðar)
+variance component,dreifniliður
+variance component,dreifnisliðurinn
 variance,dreifitala
 variance,frávik
 variances,frávik
@@ -9807,6 +10056,7 @@ various kinds,ýmsu tagi
 various,mismunandi
 varying,mismunandi
 vascular disease,æðasjúkdóm
+vast,víðáttumikinn
 vat,ker
 vaulted ceiling,hvelfing
 vaulted,valt
@@ -9826,6 +10076,7 @@ verbalize,fjölyrða
 verbalize,orða
 verdict,úrskurðar
 verdict,úrskurðum
+verdict,úrskurður
 verge,jaðar
 verifiable,sannanlegum
 verify,sannreynd
@@ -9848,6 +10099,7 @@ very well,mætavel
 vessel,ílát
 vessel,ker
 viaduct,dalbrú
+vibrant,litríkt
 victim,fórnarlamb
 video call,myndsimtal
 video file,myndbandsskrá
@@ -9874,6 +10126,7 @@ vitamin,bætiefni
 vitreous floaters,augngrugg
 vitreous fluid,glerhlaupslos
 vitreous,glerkenndur
+vivid,litríkt
 vocal organs,talfærin
 voicemail,talskilaboð
 voice recognition,raddkennsl
@@ -9889,6 +10142,7 @@ volcano,eldgos
 volcano,gos
 volley,dempa
 volume,rúmmál
+voracious,gráðugri
 voracious,gráðugur
 voting in the referendum,þjóðaratkvæðagreiðsla
 vowel,sérhljóð
@@ -9915,6 +10169,7 @@ warranty,ábyrgð
 warrior,bardagakappi
 warrior,kappi
 war,styrjaldar
+washing line pole,snúrustaur
 wash myself,þvegið mér
 wash our hands of him,láta sigla sinn sjó
 was in the mood,var í hamnum
@@ -9952,6 +10207,7 @@ weak spot,veikleiki
 weak-willed,veiklundaðan
 wealth wellbeing,efnahagur
 wealthy,auðfýkingur
+wear out,slitna
 weary,aðframkominn
 weary,luinn
 weather conditions,veðrabrigði
@@ -9969,6 +10225,7 @@ welcome,viðtöku
 welfare ministry,velferðarráðuneytisins
 well done,veldonn
 well-established,gróinn
+well,gryfja
 well off,rík
 well rested,úthvíldur
 well,vatnsból
@@ -9991,7 +10248,9 @@ while,skeið
 whim,spurn
 whiny,frekur
 whipping boy,blóraböggull
+whip,þeyta
 whisk,hrísla
+whisk,þeyta
 whistle,blístra
 whistleblower,uppljóstrari
 whistle,gnauða
@@ -10018,6 +10277,7 @@ wide-ranging,víðtæk
 wide-reaching,stórfellt
 wide,rúmur
 wide,skýrt rúmt
+wide,víðáttumikinn
 wide,víður
 wield,beita
 wielder,handhöfum
@@ -10035,6 +10295,7 @@ will,vilyrði
 wimp,héri
 windiness,mont
 wind noises,vindgnauð
+window,lúga
 window pane,rúða
 wind up,stríða
 wing,álma
@@ -10121,6 +10382,7 @@ wormhole,ormagryfjuna
 worry,kveið
 worship,dýrkun
 worth it,borgar sig
+worth it,nískan
 worth it,skila
 worthless,einskis virði
 worth,virði
