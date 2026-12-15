@@ -16,7 +16,7 @@ viðeigandi,relevant
 viðeigandi,suitable
 berst,
 samsköttun,joint taxation
-óvígðri
+óvígðri,
 bráðabirgða,
 ívilnun,
 greinargerð,
@@ -28,7 +28,9 @@ vísindastarfa,
 lífeyrisgreiðslur,
 umfram,beyond
 umfram,above
-hreinar tekjur,
+hreinar tekjur,residual income
+hreinar tekjur,net revenue
+hreinar tekjur,net profit
 samræmingarblaði,worksheet
 samræmingarblaði,reconciliation sheet
 sjálfstæðri starfsemi,
