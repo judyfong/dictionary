@@ -696,6 +696,8 @@ chalkboard,skólatafla
 challenge,áskorun
 chance,möguleika
 chance,forvöð
+chance,handahóf
+chance,tilviljun
 chance,handahófskenndur
 chance,handshófskenndur
 change of measure,málskipti
@@ -3453,6 +3455,8 @@ rake,hrífa
 ram,hrútur
 ranch,búgarður
 random,handahófskenndur
+randomness,handahóf
+randomness,tilviljun
 range,spönn
 range,drægni
 ranger talk,fræðsluganga
