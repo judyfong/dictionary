@@ -508,6 +508,7 @@ bragging,mont
 brain cell,heilafruma
 brain stem,heilastofn
 brake housing,bremsubarki
+brain teaser,gestaþraut
 brainwash,heilaþvo
 brave,hugdjarfur
 brave, hugprúður
@@ -2824,6 +2825,7 @@ narwhal,náhvalur
 nasal root,nefrót
 natant,fljótandi
 national level,landsvísa
+national treasure,þjóðargersemi
 nationally,landsvísa
 nationality,ríkisfang
 natural,hispurslaus
@@ -3404,6 +3406,7 @@ pursue,stundaðar
 pushup,armbegyja
 pushy,frekur
 put into debt,skuldsetja
+puzzle,gestaþraut
 Pyrex,eldföstu móti
 p.s.,e.s.
 quail,kornhæna
@@ -4196,6 +4199,8 @@ Stjörnufræði,astronomy
 stochastic taggers,líkindamarkarar
 stochastic taggers,tölfræðimarkarar
 stock,kraftur
+stock,forði
+stockpile,forði
 stolen goods,þýfi
 stoma,stóma
 stoma,op
@@ -4216,6 +4221,7 @@ stopper,tappi
 stopwatch,skeiðklukka
 stopword,stopporð
 stopword,váorð
+store,forði
 store receipt,strimill
 storm,óveður
 storm,vaða
@@ -4319,6 +4325,7 @@ superhot geothermal,ofurheitum jarðvarma
 supervised learning,leiðbeint nám
 supervised learning,"viðgjafarnám (helst ekki, viðgjöf á frekar heima innan reinforcement learning)"
 supplement,bætiefni
+supply,forði
 support,framfærsla
 support system,stoðkerfi
 support vector machines,stoðvigravélar
